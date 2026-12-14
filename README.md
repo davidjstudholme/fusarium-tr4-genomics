@@ -174,3 +174,7 @@ iqtree -s snps_final.csv.haplotype.nex.uniqueseq.phy -m TIM2+I+G -bb 1000
 ## Related research
 
 The [Fusarium synteny repository](https://github.com/davidjstudholme/fusarium-synteny) provides complementary chromosome-scale comparative visualisation using the UK0001 reference assembly and other reference genomes. The commands in this repository record the published analysis; review local paths, dependencies and intermediate-file removal commands before rerunning.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
